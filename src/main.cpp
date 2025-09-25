@@ -2,7 +2,7 @@
 #include <PubSubClient.h>
 
 // ====== ตั้งค่า Wi-Fi ======
-const char* ssid = "Nine";
+//const char* ssid = "Nine";
 const char* password = "11223344";
 
 // ====== ตั้งค่า ThingSpeak MQTT ======
